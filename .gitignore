@@ -1,0 +1,50 @@
+# Local secrets and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secrets*
+*token*
+*.local
+*.local.*
+AGENTS.md
+
+# User data, profiles and generated logs
+*.log
+logs/
+evidence/
+profiles/
+worlds/
+minecraftWorlds/
+*.mcworld
+*.db
+*.sqlite*
+
+# Game assets, binaries and downloaded dependencies
+*.apk
+*.aab
+*.so
+*.so.*
+*.AppImage
+*.zip
+*.tar.gz
+*.7z
+*.bin
+*.exe
+build/
+build-*/
+artifacts/
+cache/
+.cache/
+__pycache__/
+.venv/
+node_modules/
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/
